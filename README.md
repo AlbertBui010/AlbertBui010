@@ -20,4 +20,4 @@ Full-stack Engineer | Backend, AI/LLM, Observability, DevOps
 • Product • Reliability • Observability • Minimalism
 
 **Connect**  
-LinkedIn: [Albert Bui](https://www.linkedin.com/in/quy-bui-quang-449a8427a/)
+LinkedIn: [Quy Bui Quang](https://www.linkedin.com/in/quy-bui-quang-449a8427a/)
